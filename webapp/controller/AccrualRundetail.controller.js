@@ -7,6 +7,8 @@ sap.ui.define([
     "use strict";
     return Controller.extend("com.cy.rbm.controller.AccrualRundetail", {
 
+
+        
         onInit() {
             this.getOwnerComponent()
                 .getRouter()
